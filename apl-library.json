@@ -1,0 +1,20 @@
+{
+  "name": "grafana_client",
+  "package": "grafana-client",
+  "version": "1.0.0",
+  "title": "مكتبة grafana_client — مكتبة grafana_client للغة APL للغة APL",
+  "description": "مكتبة grafana_client للغة APL. كلمات عربية للغة APL تلف حزمة grafana_client.",
+  "entry": "grafana_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "grafana-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "grafana_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-grafana_client"
+}
